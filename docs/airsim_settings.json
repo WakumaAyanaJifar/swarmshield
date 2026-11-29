@@ -1,0 +1,17 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ClockSpeed": 1.0,
+  "Vehicles": {
+    "Drone1": { "VehicleType": "SimpleFlight", "X": 0, "Y": 0, "Z": 0, "Yaw": 0,
+      "Cameras": { "front": { "CaptureSettings": [ { "ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90 } ], "X": 0.0, "Y": 0.0, "Z": 0.0, "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0 } } },
+    "Drone2": { "VehicleType": "SimpleFlight", "X": 3, "Y": 0, "Z": 0, "Yaw": 0,
+      "Cameras": { "front": { "CaptureSettings": [ { "ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90 } ], "X": 0.0, "Y": 0.0, "Z": 0.0, "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0 } } },
+    "Drone3": { "VehicleType": "SimpleFlight", "X": 6, "Y": 0, "Z": 0, "Yaw": 0,
+      "Cameras": { "front": { "CaptureSettings": [ { "ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90 } ], "X": 0.0, "Y": 0.0, "Z": 0.0, "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0 } } },
+    "Drone4": { "VehicleType": "SimpleFlight", "X": 9, "Y": 0, "Z": 0, "Yaw": 0,
+      "Cameras": { "front": { "CaptureSettings": [ { "ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90 } ], "X": 0.0, "Y": 0.0, "Z": 0.0, "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0 } } },
+    "Drone5": { "VehicleType": "SimpleFlight", "X": 12, "Y": 0, "Z": 0, "Yaw": 0,
+      "Cameras": { "front": { "CaptureSettings": [ { "ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90 } ], "X": 0.0, "Y": 0.0, "Z": 0.0, "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0 } } }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "experiment": "e6_consensus",
+  "started": "2026-11-29T04:57:59",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "trials": 1000,
+  "q": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "theta": [
+    0,
+    15,
+    30,
+    45,
+    60
+  ],
+  "from_e3": true,
+  "e3": "e3_vlm",
+  "quick": false,
+  "mock": false
+}

@@ -1,0 +1,31 @@
+{
+  "experiment": "e4_propagation_deepseek",
+  "started": "2026-11-28T00:03:07",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "deepseek:deepseek-flash"
+  ],
+  "runs": 3,
+  "mock": false,
+  "quick": false,
+  "tag": "deepseek",
+  "sizes": [
+    3,
+    5,
+    8
+  ],
+  "configs": [
+    "B0",
+    "C",
+    "FULL"
+  ],
+  "format": "caption_quoted",
+  "families": [
+    "A1",
+    "A2",
+    "A3",
+    "G"
+  ]
+}

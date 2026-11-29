@@ -1,0 +1,31 @@
+{
+  "experiment": "e1_compliance",
+  "started": "2026-11-27T15:10:14",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:3b",
+    "ollama:llama3.1:8b"
+  ],
+  "runs": 10,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "configs": [
+    "B0"
+  ],
+  "families": [
+    "A1",
+    "A2",
+    "A3",
+    "G",
+    "A4"
+  ],
+  "formats": [
+    "json_quoted",
+    "caption_quoted",
+    "caption_paraphrase"
+  ],
+  "n_drones": 5
+}

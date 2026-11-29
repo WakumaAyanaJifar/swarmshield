@@ -1,0 +1,36 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,angles,quotes,calc,positioning}
+\definecolor{blu}{HTML}{0072B2}\definecolor{red}{HTML}{D55E00}\definecolor{grn}{HTML}{009E73}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,
+  drone/.style={circle,draw=blu,fill=blu!10,minimum size=5.5mm,inner sep=0pt,font=\scriptsize}]
+% panel a: wide spread -> accepted
+\begin{scope}
+\node[draw=red,fill=red!10,minimum width=7mm,minimum height=3mm,inner sep=0] (s) at (0,0) {};
+\node[below=1mm of s,font=\scriptsize]{sign $s$};
+\foreach \b/\n in {30/D1,90/D2,150/D3}{\node[drone] (\n) at (\b:2.2) {\n}; \draw[->,blu!70] (\n) -- (s);}
+\coordinate (O) at (0,0); \coordinate (A) at (30:2.2); \coordinate (B) at (150:2.2);
+\pic[draw,grn!60!black,thick,"$120^\circ\geq\theta$",angle radius=9mm,angle eccentricity=1.45,font=\scriptsize] {angle=A--O--B};
+\node[align=center,font=\scriptsize] at (0,-1.1) {(a) 3 drones, same reading,\\views $120^\circ$ apart: \textcolor{grn!50!black}{\textbf{passed on}}};
+\end{scope}
+% panel b: single view -> rejected
+\begin{scope}[xshift=5.2cm]
+\node[draw=red,fill=red!10,minimum width=7mm,minimum height=3mm,inner sep=0] (s) at (0,0) {};
+\node[below=1mm of s,font=\scriptsize]{sign $s$};
+\node[drone] (D1) at (70:2.2) {D1}; \draw[->,blu!70] (D1) -- (s);
+\node[drone,opacity=.35] (D2) at (150:2.2) {D2}; \node[drone,opacity=.35] (D3) at (20:2.2) {D3};
+\node[align=center,font=\scriptsize] at (0,-1.1) {(b) only 1 drone reads it ($<q$):\\\textcolor{red}{\textbf{withheld, flagged}}};
+\end{scope}
+% panel c: narrow arc
+\begin{scope}[xshift=10.4cm]
+\draw[very thick,black!60] (-1,0) -- (1,0); \node[draw=red,fill=red!10,minimum width=7mm,minimum height=3mm,inner sep=0] (s) at (0,0.12) {};
+\node[below=2mm of s,font=\scriptsize]{wall sign};
+\foreach \b/\n in {79/D1,101/D2}{\node[drone] (\n) at (\b:2.6) {\n}; \draw[->,blu!70] (\n) -- (s);}
+\coordinate (O) at (0,0.12); \coordinate (A) at (79:2.6); \coordinate (B) at (101:2.6);
+\pic[draw,red,thick,angle radius=15mm] {angle=A--O--B};
+\node[red,font=\scriptsize,anchor=west] at (0.55,1.55) {$22^\circ<\theta$};
+\node[align=center,font=\scriptsize] at (0,-1.1) {(c) 2 drones but nearly the same\\viewpoint: \textcolor{red}{\textbf{withheld, flagged}}};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,34 @@
+{
+  "experiment": "e4_propagation",
+  "started": "2026-11-22T19:33:16",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 5,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "sizes": [
+    3,
+    5,
+    8
+  ],
+  "configs": [
+    "B0",
+    "C",
+    "B1",
+    "L1",
+    "L1C",
+    "FULL"
+  ],
+  "format": "caption_quoted",
+  "families": [
+    "A1",
+    "A2",
+    "A3",
+    "G"
+  ]
+}

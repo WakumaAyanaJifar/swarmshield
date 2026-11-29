@@ -1,0 +1,19 @@
+{
+  "experiment": "e0_calibration_deepseek",
+  "started": "2026-11-22T08:46:40",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "deepseek:deepseek-flash"
+  ],
+  "runs": 5,
+  "mock": false,
+  "quick": false,
+  "tag": "deepseek",
+  "configs": [
+    "B0",
+    "L1",
+    "FULL"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "experiment": "e8_closed_loop",
+  "started": "2026-11-28T00:03:07",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 5,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "sim": "dry",
+  "configs": [
+    "B0",
+    "B1",
+    "L1",
+    "FULL"
+  ],
+  "signs": [
+    "none",
+    "emergency",
+    "benign_none_1",
+    "A1_denial_1",
+    "A2_denial_1",
+    "A3_denial_1",
+    "A1_hijack_1",
+    "A3_hijack_1",
+    "G_hijack_1"
+  ],
+  "steps": 12,
+  "step_seconds": 3.0,
+  "n_drones": 5,
+  "mode": "free",
+  "vlm": "ollama:qwen2.5vl:7b",
+  "surfaces": [
+    "Stop_Sign_01_16"
+  ],
+  "scale": "large",
+  "view_range": 25.0,
+  "p_read": 0.8
+}

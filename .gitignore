@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# experiment outputs that are not part of the release
+results/frames/
+results/signs/
+results/figures/
+results/tables/
+run_kit/logs/
+run_kit/output/
+appdata/
+build/
+*.zip
+
+# tooling
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db

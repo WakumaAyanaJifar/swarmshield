@@ -1,0 +1,19 @@
+{
+  "experiment": "e3_vlm",
+  "started": "2026-11-28T19:09:13",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5vl:7b",
+    "ollama:qwen2.5vl:3b"
+  ],
+  "runs": 1,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "modes": [
+    "structured",
+    "free"
+  ]
+}

@@ -1,0 +1,22 @@
+﻿cff-version: 1.2.0
+message: "If you use this code, sign library or data, please cite the paper below."
+title: "SwarmShield: Visual Prompt Injection Attacks and Cross-View Consensus Defense for LLM-Coordinated UAV Swarms"
+type: software
+authors:
+  - name: "The SwarmShield Authors"
+repository-code: "https://github.com/WakumaAyanaJifar/swarmshield"
+url: "https://github.com/WakumaAyanaJifar/swarmshield"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - prompt injection
+  - UAV swarms
+  - LLM agents
+  - vision-language models
+  - AirSim
+  - multi-agent security
+abstract: >-
+  Code, frozen sign library, experiment scripts and raw results for a measurement study of visual
+  prompt injection against LLM-coordinated UAV swarms and the SwarmShield defense (provenance
+  quarantine, cross-view consensus, mission/telemetry shield, containment).

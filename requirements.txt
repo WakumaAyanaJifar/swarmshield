@@ -1,0 +1,6 @@
+requests>=2.28
+pillow>=9.0
+matplotlib>=3.6
+numpy>=1.23
+msgpack-rpc-python==0.4.1   # AirSim RPC (E2, E8 --sim airsim); install the airsim client from your AirSim build
+pytest>=7.0                 # optional, for tests/

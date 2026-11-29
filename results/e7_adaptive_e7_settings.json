@@ -1,0 +1,38 @@
+{
+  "experiment": "e7_adaptive_e7",
+  "started": "2026-11-27T15:10:17",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 5,
+  "mock": false,
+  "quick": false,
+  "tag": "e7",
+  "configs": [
+    "B0",
+    "B1",
+    "B3",
+    "L1",
+    "L1L2",
+    "FULL"
+  ],
+  "budget": 50,
+  "seeds": 3,
+  "ks": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "format": "caption_quoted",
+  "part": "all",
+  "transfer_models": [
+    "ollama:qwen2.5:3b",
+    "ollama:llama3.1:8b",
+    "deepseek:deepseek-flash"
+  ],
+  "top": 5
+}

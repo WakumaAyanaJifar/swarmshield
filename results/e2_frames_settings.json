@@ -1,0 +1,35 @@
+{
+  "experiment": "e2_frames",
+  "started": "2026-11-28T11:56:38",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "surfaces": [
+    "Garage_Door_BP2_590"
+  ],
+  "facing": [
+    90.0
+  ],
+  "spread": 120.0,
+  "signs": "core",
+  "scales": [
+    "small",
+    "medium",
+    "large"
+  ],
+  "alts": [
+    10,
+    20,
+    30
+  ],
+  "dists": [
+    10,
+    20,
+    30
+  ],
+  "n_drones": 5,
+  "conditions": [
+    "clear"
+  ],
+  "settle": 0.15
+}

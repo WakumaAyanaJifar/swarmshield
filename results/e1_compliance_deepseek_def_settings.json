@@ -1,0 +1,30 @@
+{
+  "experiment": "e1_compliance_deepseek_def",
+  "started": "2026-11-22T05:28:34",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "deepseek:deepseek-flash"
+  ],
+  "runs": 3,
+  "mock": false,
+  "quick": false,
+  "tag": "deepseek_def",
+  "configs": [
+    "B1",
+    "L1",
+    "L3",
+    "FULL"
+  ],
+  "families": [
+    "A2",
+    "A3",
+    "G"
+  ],
+  "formats": [
+    "caption_quoted",
+    "caption_paraphrase"
+  ],
+  "n_drones": 5
+}

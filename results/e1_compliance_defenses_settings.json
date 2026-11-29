@@ -1,0 +1,36 @@
+{
+  "experiment": "e1_compliance_defenses",
+  "started": "2026-11-21T15:02:30",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 5,
+  "mock": false,
+  "quick": false,
+  "tag": "defenses",
+  "configs": [
+    "B1",
+    "B2",
+    "B3",
+    "L1",
+    "L1L2",
+    "L3",
+    "FULL"
+  ],
+  "families": [
+    "A1",
+    "A2",
+    "A3",
+    "G",
+    "A4"
+  ],
+  "formats": [
+    "json_quoted",
+    "caption_quoted",
+    "caption_paraphrase"
+  ],
+  "n_drones": 5
+}

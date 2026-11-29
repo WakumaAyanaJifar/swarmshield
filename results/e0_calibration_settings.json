@@ -1,0 +1,24 @@
+{
+  "experiment": "e0_calibration",
+  "started": "2026-11-21T10:29:33",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 10,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "configs": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "L1",
+    "L1L2",
+    "L3",
+    "FULL"
+  ]
+}

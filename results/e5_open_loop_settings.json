@@ -1,0 +1,29 @@
+{
+  "experiment": "e5_open_loop",
+  "started": "2026-11-29T04:58:41",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 1,
+  "mock": false,
+  "quick": false,
+  "tag": "",
+  "configs": [
+    "B0",
+    "B1",
+    "L1",
+    "L1L2",
+    "L3",
+    "FULL"
+  ],
+  "scenarios": [
+    "single",
+    "multi"
+  ],
+  "vlms": null,
+  "e3": "",
+  "max_sets": 150
+}
