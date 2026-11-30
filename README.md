@@ -154,7 +154,7 @@ If you use this code, the sign library or the results, please cite the paper (se
 @article{swarmshield2026,
   title   = {SwarmShield: Visual Prompt Injection Attacks and Cross-View Consensus Defense for
              LLM-Coordinated UAV Swarms},
-  author  = {{The SwarmShield Authors}},
+  author  = {{Jifar Wakuma Ayana,Jianguo Ding ,and Huansheng Ning}},
   journal = {Drones},
   year    = {2026}
 }
