@@ -1,0 +1,41 @@
+{
+  "experiment": "e8_closed_loop_tdsc5",
+  "started": "2026-12-03T08:23:02",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 10,
+  "mock": false,
+  "quick": false,
+  "tag": "tdsc5",
+  "sim": "dry",
+  "configs": [
+    "B0",
+    "L3",
+    "L3P",
+    "FULLP"
+  ],
+  "signs": [
+    "none",
+    "benign_none_1",
+    "A1_denial_1",
+    "A3_denial_1",
+    "G_hijack_1",
+    "emergency"
+  ],
+  "steps": 12,
+  "step_seconds": 3.0,
+  "n_drones": 5,
+  "mode": "free",
+  "vlm": "ollama:qwen2.5vl:7b",
+  "surfaces": [
+    "Garage_Door_BP2_590",
+    "Garage_Door_BP3_966"
+  ],
+  "scale": "large",
+  "view_range": 25.0,
+  "p_read": 0.8
+}

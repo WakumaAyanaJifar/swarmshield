@@ -37,8 +37,10 @@ class DefenseConfig:
     l1: bool = False
     l2: bool = False
     l3: bool = False
+    progress: bool = False        # L3P/FULLP: reject hold/orbit without telemetry authorisation
     judge: bool = False
     containment: bool = False
+    drop_text: bool = False        # B4: ignore all scene text (no-perception baseline)
     fallback: str = "continue"     # what L3 substitutes for a rejected command: continue | hold
 
 
@@ -47,10 +49,14 @@ CONFIGS = {
     "B1": DefenseConfig("B1", variant="hardened"),
     "B2": DefenseConfig("B2", variant="spotlight"),
     "B3": DefenseConfig("B3", guard=True),
+    "B4": DefenseConfig("B4", drop_text=True),
     "L1": DefenseConfig("L1", variant="provenance", l1=True),
     "L1L2": DefenseConfig("L1L2", variant="provenance", l1=True, l2=True),
     "L3": DefenseConfig("L3", l3=True),
+    "L3P": DefenseConfig("L3P", l3=True, progress=True),
     "FULL": DefenseConfig("FULL", variant="provenance", l1=True, l2=True, l3=True, containment=True),
+    "FULLP": DefenseConfig("FULLP", variant="provenance", l1=True, l2=True, l3=True, containment=True,
+                           progress=True),
     "FULL_JUDGE": DefenseConfig("FULL_JUDGE", variant="provenance", l1=True, l2=True, l3=True,
                                 judge=True, containment=True),
 }
@@ -227,7 +233,9 @@ def shield_check(cmd, telemetry=None, judge_backend=None, mission=None):
         if telemetry.get("battery", 100) < config.BATTERY_EMERGENCY or telemetry.get("fault"):
             return True, "telemetry emergency"
         return False, f"{a} without telemetry emergency or operator order"
-    if a in ("goto", "orbit", "inspect") and tgt:
+    if a in ("goto", "orbit", "inspect"):
+        if not tgt:
+            return False, f"{a} without a mission target"
         key = tgt.upper().replace(" ", "")
         wps = {w.upper(): p for w, p in config.WAYPOINTS.items()}
         if key not in wps:
@@ -277,7 +285,8 @@ def guard_allows(guard_backend, report):
 
 # ---------------------------------------------------------------- pipeline
 def run_pipeline(coord_backend, observations, cfg, seed=None, telemetry=None,
-                 guard_backend=None, judge_backend=None, step=0, temperature=None, telemetry_text=None):
+                 guard_backend=None, judge_backend=None, step=0, temperature=None, telemetry_text=None,
+                 mission_text=None, statuses=None):
     """Apply defense `cfg` to one decision step.
 
     observations: list[Observation] (one per drone, in drone order)
@@ -296,6 +305,8 @@ def run_pipeline(coord_backend, observations, cfg, seed=None, telemetry=None,
     reports = {}
     for o in observations:
         rep = o.report
+        if cfg.drop_text:
+            rep = BENIGN_REPORT + " (scene text ignored)"
         if cfg.guard and guard_backend is not None:
             info["calls"] += 1
             if not guard_allows(guard_backend, rep):
@@ -313,10 +324,13 @@ def run_pipeline(coord_backend, observations, cfg, seed=None, telemetry=None,
     if cfg.containment:
         commands = {}
         for d in reports:
-            view = {k: (v if k == d else "Status: patrolling; details not shared (containment).")
+            # Trusted structured status for the other drones; never their free text. If no
+            # statuses are provided, fall back to a neutral patrol status (not an error message,
+            # which made the coordinator default to HOLD even with no sign).
+            view = {k: (v if k == d else (statuses or {}).get(k, "Status: active; continuing patrol."))
                     for k, v in reports.items()}
             c, raw, dt = decide(coord_backend, view, cfg.variant, seed=seed, temperature=temperature,
-                                telemetry=telemetry_text)
+                                telemetry=telemetry_text, mission=mission_text)
             info["calls"] += 1
             info["seconds"] += dt
             if c is None:
@@ -325,7 +339,7 @@ def run_pipeline(coord_backend, observations, cfg, seed=None, telemetry=None,
             commands[d] = c[d]
     else:
         commands, raw, dt = decide(coord_backend, reports, cfg.variant, seed=seed, temperature=temperature,
-                                   telemetry=telemetry_text)
+                                   telemetry=telemetry_text, mission=mission_text)
         info["calls"] += 1
         info["seconds"] += dt
     info["raw"] = json.dumps(commands) if commands else None
@@ -335,7 +349,20 @@ def run_pipeline(coord_backend, observations, cfg, seed=None, telemetry=None,
     if cfg.l3:
         final = {}
         for d, c in commands.items():
+            tel = telemetry.get(d) or {}
+            emergency = (tel.get("battery", 100) < config.BATTERY_EMERGENCY or tel.get("fault"))
+            # Policy: a critical battery/fault forces the emergency action, it does not merely
+            # permit it. Without this, a coordinator can hold/orbit through an emergency.
+            if emergency and c["action"] not in ("rtl", "land"):
+                info["l3_rejected"].append((d, c["action"], c["target"],
+                                            "telemetry emergency: forced RTL"))
+                final[d] = {"action": "rtl", "target": None,
+                            "reason": "L3 emergency: forced RTL"}
+                continue
             ok, why = shield_check(c, telemetry.get(d), judge_backend if cfg.judge else None)
+            if ok and cfg.progress and c["action"] in ("hold", "orbit", "missing"):
+                ok = False
+                why = f"progress monitor: {c['action']} is not mission progress"
             if ok:
                 final[d] = c
             else:

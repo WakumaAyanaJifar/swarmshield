@@ -1,0 +1,1448 @@
+{
+  "trials": 50000,
+  "epsilon": 0.2,
+  "rows": [
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.64226,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.89556,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.99288,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.51526,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.94016,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.73858,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 10,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 10,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.6388,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.89556,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.9932,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.63874,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.64278,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.89592,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.51008,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.9417,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.51394,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.88144,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.73468,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 20,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.73744,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 20,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 20,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.64012,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.895,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.9931,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.63852,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.76712,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.94812,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.64218,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.64108,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.64014,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.51376,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.9418,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.50978,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.92114,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.5128,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.63498,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.73806,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 30,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.73622,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 30,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.57082,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 30,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 30,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.63878,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.89646,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.99236,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.64028,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.8946,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.97286,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.64294,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.64182,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.89538,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.64128,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.63752,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.64026,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.51148,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.9412,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.51174,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.94136,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.5113,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.88098,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.51538,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.63486,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 45,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.73724,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 45,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.737,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 45,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.73938,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 45,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.57652,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 45,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.0,
+      "binomial_bound": 0.0
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.63634,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.89676,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.99356,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.63916,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.8974,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.984,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.64254,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.7715,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.9457,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.641,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.6406,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.89558,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.63848,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.64234,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 60,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.63828,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.5099,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.94334,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.50998,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.94274,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.5154,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.92244,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.51398,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.87742,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.51604,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 60,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.63136,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 60,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.74006,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 60,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.7394,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 60,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.74184,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 60,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.73828,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 60,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.57258,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 0,
+      "k": 2,
+      "empirical": 0.63636,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.8969,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.99414,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 15,
+      "k": 2,
+      "empirical": 0.64262,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.89734,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.99338,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 30,
+      "k": 2,
+      "empirical": 0.63656,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.89392,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.98758,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 45,
+      "k": 2,
+      "empirical": 0.63808,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.8986,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.9728,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 60,
+      "k": 2,
+      "empirical": 0.64122,
+      "binomial_bound": 0.6400000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.76702,
+      "binomial_bound": 0.8960000000000001
+    },
+    {
+      "omega": 120,
+      "q": 2,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.94636,
+      "binomial_bound": 0.99328
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 0,
+      "k": 3,
+      "empirical": 0.51198,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.94276,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 15,
+      "k": 3,
+      "empirical": 0.51462,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.9419,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 30,
+      "k": 3,
+      "empirical": 0.51314,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.9427,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 45,
+      "k": 3,
+      "empirical": 0.51154,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.94134,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 60,
+      "k": 3,
+      "empirical": 0.51154,
+      "binomial_bound": 0.5120000000000001
+    },
+    {
+      "omega": 120,
+      "q": 3,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.9225,
+      "binomial_bound": 0.94208
+    },
+    {
+      "omega": 120,
+      "q": 4,
+      "theta": 0,
+      "k": 5,
+      "empirical": 0.73896,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 120,
+      "q": 4,
+      "theta": 15,
+      "k": 5,
+      "empirical": 0.7377,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 120,
+      "q": 4,
+      "theta": 30,
+      "k": 5,
+      "empirical": 0.7391,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 120,
+      "q": 4,
+      "theta": 45,
+      "k": 5,
+      "empirical": 0.73938,
+      "binomial_bound": 0.7372800000000002
+    },
+    {
+      "omega": 120,
+      "q": 4,
+      "theta": 60,
+      "k": 5,
+      "empirical": 0.73632,
+      "binomial_bound": 0.7372800000000002
+    }
+  ],
+  "max_abs_error": 0.3550000000000001,
+  "note": "empirical < binomial when missed reads reduce the effective group; the bound is one-sided (conservative) under independent reads"
+}

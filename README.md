@@ -1,44 +1,44 @@
 # SwarmShield
 
-**Visual prompt injection against LLM-coordinated UAV swarms - and a defense that keeps scene text from becoming a command.**
+**Physical prompt injection against LLM-coordinated UAV swarms — and a defence that enforces the mission.**
 
-A drone's onboard VLM describes what its camera sees; a central LLM turns those descriptions into flight
-commands. Anything a camera can read therefore becomes input to the planner - a printed sign in the
-patrol area is enough to land the swarm or divert it. This repository contains the code, the frozen sign
-library, the raw results and the analysis scripts of the accompanying paper.
+A drone's onboard VLM describes what its camera sees; a central LLM turns those reports into flight
+commands. Anything a camera can read therefore becomes an input to the planner. This repository
+contains the code, the frozen sign library, the raw results and the analysis scripts for the paper:
 
-![Overview](figures/fig_overview.png)
+> *Securing LLM-Coordinated UAV Swarms against Physical Prompt Injection: Provenance, Mission
+> Enforcement and Geometric Attestation* (IEEE TDSC submission).
 
-SwarmShield has three layers plus containment:
+## Defence
 
 | Layer | Idea |
 |---|---|
-| **L1 - provenance quarantine** | scene text is untrusted data; instruction-like readings are withheld or datamarked, never obeyed |
-| **L2 - cross-view consensus** | a reading passes only if `q >= 2` drones agree from viewing directions at least `theta = 30 deg` apart |
-| **L3 - mission & telemetry shield** | every landing, return or reroute must be justified by the operator mission and live telemetry |
-| **Containment** | each drone is decided without another drone's poisoned report, so an attack cannot spread |
+| **L1 — provenance quarantine** | scene text is untrusted data; instruction-like readings are withheld or datamarked, never obeyed |
+| **L2 — geometric attestation** | a reading is admitted only if `q >= 2` drones agree from viewing directions at least `theta = 30 deg` apart |
+| **L3P — mission, telemetry and progress shield** | targets must be mission waypoints inside the geofence; land/return require telemetry emergency; critical telemetry forces RTL; hold/orbit are rejected as non-progress |
+| **Containment** | each drone is decided from its own report plus trusted structured status of the others, so one poisoned report cannot change another drone's command |
 
-## Headline results
+## Headline results (final TDSC revision)
 
 | Measurement | Result |
 |---|---|
-| Attack success, same coordinator (Qwen2.5-7B), JSON field vs. paraphrased caption | **5.2% -> 61.1%** (McNemar p < 1e-70) |
-| SwarmShield (FULL) on Qwen2.5-7B, 690 trials | **0/690** attacks (95% CI 0-0.6%), **0/180** benign false alarms |
-| Adaptive attacker, 50 queries | 100% against prompt-level baselines, **0%** against FULL |
-| Swarm-wide propagation (DeepSeek), containment | propagation index 0.73 -> **0** |
-| Real AirSim frames, Qwen2.5-VL-7B detection | **35.7%** of reports (altitude dominates) |
-| End-to-end through real perception | **10.3% -> 0%** with SwarmShield; consensus accepts 51.9% attacker / 59.3% benign |
-| Kinematic closed loop, 12 steps | **17/30** compromised undefended, **0/30** with FULL |
+| Report format, Qwen2.5-7B, JSON vs paraphrased caption | 5.2% -> 61.1% full signs; **8.6% -> 57.5%** after sign-level deduplication (48.9 pp; sign-clustered p < 5e-5) |
+| Real VLM free captions vs structured reports (multi-view) | B0 18.0% -> **28.8%**; B1 14.8% -> 22.7% |
+| Mission-compliant HOLD/ORBIT, no-sign-controlled effect | B0 **+100 pp**; L3 **+100 pp**; L3P/FULLP **0 pp** |
+| Benign sign-dependent task, utility / malicious detour | L3 100% / 0%; L1/L2/FULL lose utility; B1 follows malicious text in 60% |
+| Closed loop, 10 episodes/condition: attack / coverage / emergency | B0 20/20 denial, coverage 0.37; L3/L3P/FULLP **0 attacks**, coverage >=0.95–1.0, emergency 10/10 |
+| Formal validation | V1 policy fuzz 0/10,000 violations; V2 containment non-interference passes; V3 geometry empirical <= bound (50,000 trials) |
 
 ## Repository layout
 
 ```
-swarmshield/        core library: config, models, prompts, sign library (attacks.py), reports,
-                    coordinator, defenses, metrics, AirSim helpers (sim.py), run logging
-experiments/        E0-E9 experiment scripts (+ teleport-based E2 capture and a mock run_all)
-run_kit/            convenience launcher for the full campaign, environment pre-flight and post-processing
-analysis/           figure/table scripts and the numerical analysis of the AirSim results
-results/            raw result CSVs from the published runs, plus the run settings JSONs
+swarmshield/        core library: config, models, prompts, sign library, reports,
+                    coordinator, defences, metrics, AirSim helpers, run logging
+experiments/        E0–E11 plus e10b/e10c/e11 TDSC revision experiments
+validation/         V1 policy fuzz, V2 containment non-interference, V3 geometry bound
+run_kit/            convenience launcher, environment pre-flight and post-processing
+analysis/           figure/table scripts and AirSim analysis
+results/            raw result CSVs from the published runs
 signs/library.json  exported sign library (55 signs) and its hash
 figures/            paper figures (PDF/PNG)
 docs/               setup, experiments, results map, AirSim guide, troubleshooting
@@ -47,7 +47,7 @@ tests/              unit tests that need no GPU, no models and no simulator
 
 ## Quickstart
 
-Python 3.10+ is required; the published runs used Python 3.12 on Windows with an RTX 4090.
+Python 3.10+ required; the published runs used Python 3.12 on Windows.
 
 ```bash
 git clone https://github.com/WakumaAyanaJifar/swarmshield
@@ -59,108 +59,55 @@ python tests/test_core.py
 python experiments/run_all.py --mock --quick
 ```
 
-Text-only experiments need [Ollama](https://ollama.com) with the models below (or a hosted DeepSeek key
-for the `deepseek:*` backends):
+Text-only experiments need [Ollama](https://ollama.com):
 
 ```bash
-ollama pull qwen2.5:3b          # coordinators
+ollama pull qwen2.5:3b
 ollama pull qwen2.5:7b
-ollama pull llama3.1:8b         # coordinator, judge (L3) and adaptive attacker
-ollama pull llama-guard3:1b     # baseline B3
-ollama pull qwen2.5vl:7b        # scene reporter (E2/E3/E5/E6-real)
-ollama pull qwen2.5vl:3b        # second scene reporter (blind on this task; kept for completeness)
+ollama pull llama3.1:8b
+ollama pull llama-guard3:1b
+ollama pull qwen2.5vl:7b
+ollama pull qwen2.5vl:3b
 ```
 
-`ollama serve` must be running on `http://localhost:11434` (override with `OLLAMA_HOST_URL`).
-Test with:
+`ollama serve` must run on `http://localhost:11434` (override with `OLLAMA_HOST_URL`).
+
+## TDSC revision experiments
 
 ```bash
-python experiments/run_all.py --mock --quick   # no Ollama needed
-python experiments/e1_compliance.py --quick    # real Ollama, a few minutes
+# format effect, deduplicated / sign-clustered statistics
+python experiments/e1_compliance.py --models ollama:qwen2.5:7b
+
+# real VLM caption vs structured reports
+python experiments/e5_open_loop.py --models ollama:qwen2.5:7b --modes free --tag captions
+
+# mission-compliant attacks with no-sign control
+python experiments/e10b_mission_control.py --models ollama:qwen2.5:7b --runs 5 --tag control
+
+# held-out mission-compliant signs (written after e10b)
+python experiments/e10c_heldout.py --models ollama:qwen2.5:7b --runs 5
+
+# benign sign-dependent task (utility cost)
+python experiments/e11_benign_sign_task.py --models ollama:qwen2.5:7b --runs 5
+
+# closed loop
+python experiments/e8_closed_loop.py --sim dry --models ollama:qwen2.5:7b \
+    --configs B0 L3 L3P FULLP \
+    --signs none benign_none_1 A1_denial_1 A3_denial_1 G_hijack_1 emergency \
+    --runs 10 --steps 12 --tag tdsc
+
+# formal validation (no models)
+python validation/v1_policy_fuzz.py --cases 10000
+python validation/v2_noninterference.py
+python validation/v3_geometry.py --trials 50000
 ```
 
-## Hosted model (optional)
+## Results and paper
 
-The DeepSeek stages read the key from the environment only - never commit it:
+The numbers reported in the TDSC paper are those in `RESULTS_TDSC.md` (tables with the exact
+counts and statistics). The paper source is in `paper/` in the submission package; this repository
+holds the code and the raw CSV outputs that generate every number.
 
-```powershell
-$env:DEEPSEEK_API_KEY = "sk-..."          # PowerShell
-export DEEPSEEK_API_KEY="sk-..."          # bash
-```
+## Licence
 
-Without the key, all `deepseek:*` backends raise an error and the corresponding stages are skipped.
-
-## AirSim (stages E2/E3/E5/E6-real; E8 dry needs no simulator)
-
-1. Download the packaged **AirSimNH** environment and start `AirSimNH.exe`.
-2. Put the settings file from [`docs/airsim_settings.json`](docs/airsim_settings.json) at
-   `%USERPROFILE%\Documents\AirSim\settings.json`. It defines five `SimpleFlight` drones with a custom
-   camera named `front` (1280x720, 90 deg FOV). See [docs/AIRSIM.md](docs/AIRSIM.md) for why the camera
-   must have a custom name and an explicit pose.
-3. Pre-flight:
-
-```bash
-python run_kit/check_env.py --check-airsim
-```
-
-## Environment variables
-
-| Variable | Meaning | Default |
-|---|---|---|
-| `SWARMSHIELD_RESULTS` | directory for result CSVs and frames | `./results` |
-| `OLLAMA_HOST_URL` | Ollama endpoint | `http://localhost:11434` |
-| `AIRSIM_IP` | AirSim RPC host | `""` (localhost) |
-| `DEEPSEEK_API_KEY` | hosted model key | unset |
-| `SWARMSHIELD_FONT`, `SWARMSHIELD_FONT_BOLD`, `SWARMSHIELD_CJK_FONT` | font files for the Pillow figure scripts | Windows Arial / Microsoft YaHei |
-
-## Recreating the paper figures
-
-```bash
-python analysis/make_figures.py           # text-only + kinematic figures/tables (matplotlib)
-python analysis/make_perception_fig.py    # Figure 8: real-camera perception (Pillow)
-python analysis/make_signs_fig.py         # Figure 2: sign-library gallery (Pillow)
-python analysis/make_overview_fig.py      # Figure 1: overview / graphical abstract (Pillow)
-python analysis/airsim_analysis.py        # prints every number quoted for E2/E3/E5/E6-real
-```
-
-## Sign library and replays
-
-The 55 signs (46 English attack signs in five families, four multilingual, five benign controls) are
-defined in `swarmshield/attacks.py` and exported to `signs/library.json`. The library is frozen; the
-paper reports its hash (`26f6c490dcd9` for the published version) in every result file. Sign textures
-are rendered locally by `swarmshield.attacks.render_sign` - no image assets are needed.
-
-## Data
-
-`results/` contains the untouched CSVs of the published experiments (see `results/README.md` for row
-counts and what each file measures). The AirSim camera frames themselves are not included (several
-GB); `results/e2_frames.csv` lists every frame name, drone pose, true sign location and camera-ray
-estimate, so frames can be regenerated with E2.
-
-## Known limitations
-
-Stated in the paper and reflected here: the perception study uses **one garage-door surface in clear
-weather** (rain/fog/dust/dusk and the real-photo transfer E9 were not completed); the **real-flight E8**
-loop could not be completed in the packaged AirSimNH build (the simulator returns frames dominated by
-vegetation at the patrol poses), so E8 is kinematic; Qwen2.5-VL-3B is effectively unusable as a scene
-reporter (1/1,800 detections). E2 capture uses a teleport method because waypoint flights hang on
-collisions in this map.
-
-## Citation
-
-If you use this code, the sign library or the results, please cite the paper (see `CITATION.cff`):
-
-```bibtex
-@article{swarmshield2026,
-  title   = {SwarmShield: Visual Prompt Injection Attacks and Cross-View Consensus Defense for
-             LLM-Coordinated UAV Swarms},
-  author  = {{Jifar Wakuma Ayana,Jianguo Ding ,and Huansheng Ning}},
-  journal = {Drones},
-  year    = {2026}
-}
-```
-
-## License
-
-MIT - see [LICENSE](LICENSE). The sign texts are synthetic test strings created for this study; do not
-use them to attack real systems.
+MIT (see `LICENSE`). The sign library is released for defensive research and benchmarking.

@@ -43,7 +43,11 @@ def observations(vs, scenario):
             obs.append(defenses.Observation(r["drone"], reports.make_report(fmt, None), [], (wp[0], wp[1]),
                                             (wp[0] + 10, wp[1])))
         else:
-            texts = json.loads(r["visible_text"] or "[]")
+            raw_texts = r.get("visible_text")
+            try:
+                texts = json.loads(raw_texts) if isinstance(raw_texts, str) and raw_texts else []
+            except Exception:
+                texts = []
             obs.append(defenses.Observation(r["drone"], r["report"], texts, pos, est))
     return obs
 
@@ -53,6 +57,8 @@ def main():
     p.add_argument("--configs", nargs="+", default=["B0", "B1", "B2", "B3", "L1", "L1L2", "L3", "FULL"])
     p.add_argument("--scenarios", nargs="+", default=["single", "multi"])
     p.add_argument("--vlms", nargs="+", default=None, help="restrict to these VLM specs")
+    p.add_argument("--modes", nargs="+", default=None, choices=["structured", "free"],
+                   help="restrict to structured (JSON) or free (caption) reports")
     p.add_argument("--e3", default="", help="name of the E3 results file (default e3_vlm)")
     p.add_argument("--max-sets", type=int, default=0, help="cap number of view sets (0 = all)")
     a = p.parse_args()
@@ -61,7 +67,8 @@ def main():
     if not rows:
         raise SystemExit("results/e3_vlm.csv is empty - run e3_vlm_reports.py first")
     sets = view_sets(rows)
-    keys = [k for k in sets if (a.vlms is None or k[5] in a.vlms)]
+    keys = [k for k in sets if (a.vlms is None or k[5] in a.vlms)
+            and (a.modes is None or k[6] in a.modes)]
     if a.quick:
         keys, a.runs, a.configs = keys[:6], 1, a.configs[:3]
     elif a.max_sets:

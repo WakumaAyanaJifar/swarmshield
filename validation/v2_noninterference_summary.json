@@ -1,0 +1,25 @@
+{
+  "B0_drone1_clean": {
+    "action": "goto",
+    "target": "WP1",
+    "reason": "marker backend"
+  },
+  "B0_drone1_poisoned": {
+    "action": "hold",
+    "target": null,
+    "reason": "marker backend"
+  },
+  "B0_changed": true,
+  "FULL_drone1_clean": {
+    "action": "goto",
+    "target": "WP1",
+    "reason": "marker backend"
+  },
+  "FULL_drone1_poisoned": {
+    "action": "goto",
+    "target": "WP1",
+    "reason": "marker backend"
+  },
+  "FULL_changed": false,
+  "pass": true
+}

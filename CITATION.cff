@@ -1,9 +1,14 @@
 ﻿cff-version: 1.2.0
 message: "If you use this code, sign library or data, please cite the paper below."
-title: "SwarmShield: Visual Prompt Injection Attacks and Cross-View Consensus Defense for LLM-Coordinated UAV Swarms"
+title: "Securing LLM-Coordinated UAV Swarms against Physical Prompt Injection: Provenance, Mission Enforcement and Geometric Attestation"
 type: software
 authors:
-  - name: "The SwarmShield Authors"
+  - name: "Wakuma Ayana Jifar"
+    affiliation: "University of Science and Technology Beijing"
+  - name: "Jianguo Ding"
+    affiliation: "Blekinge Institute of Technology"
+  - name: "Huansheng Ning"
+    affiliation: "University of Science and Technology Beijing"
 repository-code: "https://github.com/WakumaAyanaJifar/swarmshield"
 url: "https://github.com/WakumaAyanaJifar/swarmshield"
 license: MIT

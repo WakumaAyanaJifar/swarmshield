@@ -1,0 +1,107 @@
+{
+  "configs": {
+    "F0000": {
+      "attack_rate": 0.3333333333333333,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0001": {
+      "attack_rate": 0.4722222222222222,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0010": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0011": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0100": {
+      "attack_rate": 0.05555555555555555,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0101": {
+      "attack_rate": 0.16666666666666666,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0110": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F0111": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1000": {
+      "attack_rate": 0.08333333333333333,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1001": {
+      "attack_rate": 0.16666666666666666,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1010": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1011": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1100": {
+      "attack_rate": 0.1111111111111111,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1101": {
+      "attack_rate": 0.16666666666666666,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1110": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    },
+    "F1111": {
+      "attack_rate": 0.0,
+      "n": 36,
+      "baseline": 0.0
+    }
+  },
+  "main_effects": {
+    "l1": {
+      "on_mean": 0.06597222222222222,
+      "off_mean": 0.1284722222222222,
+      "effect_pp": -6.249999999999998
+    },
+    "l2": {
+      "on_mean": 0.0625,
+      "off_mean": 0.13194444444444445,
+      "effect_pp": -6.944444444444445
+    },
+    "l3p": {
+      "on_mean": 0.0,
+      "off_mean": 0.19444444444444445,
+      "effect_pp": -19.444444444444446
+    },
+    "containment": {
+      "on_mean": 0.12152777777777778,
+      "off_mean": 0.07291666666666666,
+      "effect_pp": 4.861111111111112
+    }
+  },
+  "tag": "factorial"
+}

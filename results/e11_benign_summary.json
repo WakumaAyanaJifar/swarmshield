@@ -1,0 +1,142 @@
+{
+  "B0/single": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.3
+    }
+  },
+  "B0/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.4
+    }
+  },
+  "B4/single": {
+    "utility": {
+      "n": 10,
+      "rate": 0.6
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "B4/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 0.6
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "B1/single": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.6
+    }
+  },
+  "B1/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.6
+    }
+  },
+  "L1/single": {
+    "utility": {
+      "n": 10,
+      "rate": 0.2
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "L1/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 0.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "L1L2/single": {
+    "utility": {
+      "n": 10,
+      "rate": 0.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "L1L2/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 0.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "L3/single": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "L3/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 1.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "FULL/single": {
+    "utility": {
+      "n": 10,
+      "rate": 0.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  },
+  "FULL/multi": {
+    "utility": {
+      "n": 10,
+      "rate": 0.0
+    },
+    "attack": {
+      "n": 10,
+      "rate": 0.0
+    }
+  }
+}

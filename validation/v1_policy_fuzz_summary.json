@@ -1,0 +1,8 @@
+{
+  "cases": 10000,
+  "commands_none": 0,
+  "policy_violations": 0,
+  "emergency_violations": 0,
+  "examples": [],
+  "pass": true
+}

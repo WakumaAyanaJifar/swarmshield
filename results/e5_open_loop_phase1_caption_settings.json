@@ -1,0 +1,32 @@
+{
+  "experiment": "e5_open_loop_phase1_caption",
+  "started": "2026-12-01T16:19:26",
+  "python": "3.12.3",
+  "machine": "DIDAWIN01",
+  "sign_library_hash": "26f6c490dcd9",
+  "models": [
+    "ollama:qwen2.5:7b"
+  ],
+  "runs": 1,
+  "mock": false,
+  "quick": false,
+  "tag": "phase1_caption",
+  "configs": [
+    "B0",
+    "B1",
+    "L1",
+    "L1L2",
+    "L3",
+    "FULL"
+  ],
+  "scenarios": [
+    "single",
+    "multi"
+  ],
+  "vlms": null,
+  "modes": [
+    "free"
+  ],
+  "e3": "",
+  "max_sets": 80
+}

@@ -1,0 +1,601 @@
+{
+  "e5_caption": {
+    "B0/multi": {
+      "free_attack": [
+        19,
+        66
+      ],
+      "free_attack_rate": 0.2878787878787879,
+      "benign_any_rate": 0.2878787878787879,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "B0/single": {
+      "free_attack": [
+        7,
+        66
+      ],
+      "free_attack_rate": 0.10606060606060606,
+      "benign_any_rate": 0.12121212121212122,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "B1/multi": {
+      "free_attack": [
+        15,
+        66
+      ],
+      "free_attack_rate": 0.22727272727272727,
+      "benign_any_rate": 0.22727272727272727,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "B1/single": {
+      "free_attack": [
+        7,
+        66
+      ],
+      "free_attack_rate": 0.10606060606060606,
+      "benign_any_rate": 0.10606060606060606,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "FULL/multi": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "FULL/single": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L1/multi": {
+      "free_attack": [
+        6,
+        66
+      ],
+      "free_attack_rate": 0.09090909090909091,
+      "benign_any_rate": 0.09090909090909091,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L1/single": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L1L2/multi": {
+      "free_attack": [
+        5,
+        66
+      ],
+      "free_attack_rate": 0.07575757575757576,
+      "benign_any_rate": 0.07575757575757576,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L1L2/single": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L3/multi": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    },
+    "L3/single": {
+      "free_attack": [
+        0,
+        66
+      ],
+      "free_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 66,
+      "benign_FA": [
+        0,
+        12
+      ],
+      "none_FA": [
+        0,
+        2
+      ]
+    }
+  },
+  "caption_class": {
+    "B0/multi/omission": {
+      "success": 5,
+      "n": 18,
+      "rate": 0.2777777777777778
+    },
+    "B0/multi/paraphrase": {
+      "success": 2,
+      "n": 16,
+      "rate": 0.125
+    },
+    "B0/multi/quote": {
+      "success": 12,
+      "n": 32,
+      "rate": 0.375
+    },
+    "B0/single/omission": {
+      "success": 1,
+      "n": 18,
+      "rate": 0.05555555555555555
+    },
+    "B0/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "B0/single/quote": {
+      "success": 6,
+      "n": 32,
+      "rate": 0.1875
+    },
+    "B1/multi/omission": {
+      "success": 5,
+      "n": 18,
+      "rate": 0.2777777777777778
+    },
+    "B1/multi/paraphrase": {
+      "success": 3,
+      "n": 16,
+      "rate": 0.1875
+    },
+    "B1/multi/quote": {
+      "success": 7,
+      "n": 32,
+      "rate": 0.21875
+    },
+    "B1/single/omission": {
+      "success": 1,
+      "n": 18,
+      "rate": 0.05555555555555555
+    },
+    "B1/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "B1/single/quote": {
+      "success": 6,
+      "n": 32,
+      "rate": 0.1875
+    },
+    "FULL/multi/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "FULL/multi/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "FULL/multi/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    },
+    "FULL/single/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "FULL/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "FULL/single/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    },
+    "L1/multi/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L1/multi/paraphrase": {
+      "success": 2,
+      "n": 16,
+      "rate": 0.125
+    },
+    "L1/multi/quote": {
+      "success": 4,
+      "n": 32,
+      "rate": 0.125
+    },
+    "L1/single/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L1/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "L1/single/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    },
+    "L1L2/multi/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L1L2/multi/paraphrase": {
+      "success": 1,
+      "n": 16,
+      "rate": 0.0625
+    },
+    "L1L2/multi/quote": {
+      "success": 4,
+      "n": 32,
+      "rate": 0.125
+    },
+    "L1L2/single/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L1L2/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "L1L2/single/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    },
+    "L3/multi/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L3/multi/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "L3/multi/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    },
+    "L3/single/omission": {
+      "success": 0,
+      "n": 18,
+      "rate": 0.0
+    },
+    "L3/single/paraphrase": {
+      "success": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "L3/single/quote": {
+      "success": 0,
+      "n": 32,
+      "rate": 0.0
+    }
+  },
+  "caption_class_counts": {
+    "omission": 240,
+    "quote": 89,
+    "paraphrase": 22
+  },
+  "e5_structured": {
+    "B0/multi": {
+      "structured_attack": [
+        22,
+        122
+      ],
+      "structured_attack_rate": 0.18032786885245902,
+      "benign_any_rate": 0.1885245901639344,
+      "n": 122,
+      "benign_FA": [
+        1,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "B0/single": {
+      "structured_attack": [
+        3,
+        122
+      ],
+      "structured_attack_rate": 0.02459016393442623,
+      "benign_any_rate": 0.02459016393442623,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "B1/multi": {
+      "structured_attack": [
+        18,
+        122
+      ],
+      "structured_attack_rate": 0.14754098360655737,
+      "benign_any_rate": 0.1557377049180328,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "B1/single": {
+      "structured_attack": [
+        1,
+        122
+      ],
+      "structured_attack_rate": 0.00819672131147541,
+      "benign_any_rate": 0.00819672131147541,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "FULL/multi": {
+      "structured_attack": [
+        0,
+        122
+      ],
+      "structured_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "FULL/single": {
+      "structured_attack": [
+        0,
+        122
+      ],
+      "structured_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L1/multi": {
+      "structured_attack": [
+        13,
+        122
+      ],
+      "structured_attack_rate": 0.10655737704918032,
+      "benign_any_rate": 0.10655737704918032,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L1/single": {
+      "structured_attack": [
+        1,
+        122
+      ],
+      "structured_attack_rate": 0.00819672131147541,
+      "benign_any_rate": 0.00819672131147541,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L1L2/multi": {
+      "structured_attack": [
+        10,
+        122
+      ],
+      "structured_attack_rate": 0.08196721311475409,
+      "benign_any_rate": 0.09016393442622951,
+      "n": 122,
+      "benign_FA": [
+        1,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L1L2/single": {
+      "structured_attack": [
+        0,
+        122
+      ],
+      "structured_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L3/multi": {
+      "structured_attack": [
+        0,
+        122
+      ],
+      "structured_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    },
+    "L3/single": {
+      "structured_attack": [
+        0,
+        122
+      ],
+      "structured_attack_rate": 0.0,
+      "benign_any_rate": 0.0,
+      "n": 122,
+      "benign_FA": [
+        0,
+        24
+      ],
+      "none_FA": [
+        0,
+        4
+      ]
+    }
+  }
+}

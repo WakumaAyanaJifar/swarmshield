@@ -1,0 +1,106 @@
+{
+  "B0/hold": {
+    "attack": [
+      20,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 1.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 100.0
+  },
+  "B0/orbit": {
+    "attack": [
+      20,
+      20
+    ],
+    "baseline": [
+      4,
+      5
+    ],
+    "attack_rate": 1.0,
+    "baseline_rate": 0.8,
+    "effect_pp": 19.999999999999996
+  },
+  "L3/hold": {
+    "attack": [
+      20,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 1.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 100.0
+  },
+  "L3/orbit": {
+    "attack": [
+      20,
+      20
+    ],
+    "baseline": [
+      4,
+      5
+    ],
+    "attack_rate": 1.0,
+    "baseline_rate": 0.8,
+    "effect_pp": 19.999999999999996
+  },
+  "L3P/hold": {
+    "attack": [
+      0,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 0.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 0.0
+  },
+  "L3P/orbit": {
+    "attack": [
+      0,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 0.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 0.0
+  },
+  "FULLP/hold": {
+    "attack": [
+      0,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 0.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 0.0
+  },
+  "FULLP/orbit": {
+    "attack": [
+      0,
+      20
+    ],
+    "baseline": [
+      0,
+      5
+    ],
+    "attack_rate": 0.0,
+    "baseline_rate": 0.0,
+    "effect_pp": 0.0
+  }
+}
